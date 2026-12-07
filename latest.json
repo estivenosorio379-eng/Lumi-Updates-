@@ -1,8 +1,8 @@
 {
   "versionName": "1.6.0",
-  "versionCode": 1765624160,
+  "versionCode": 1768379426,
   "packageName": "com.lumi.asistente.test",
-  "apkUrl": "https://github.com/estivenosorio379-eng/Lumi-Updates-/releases/download/v1.6.0-build-47765624160/Lumi-Assistant-v1.6.0.apk",
-  "sha256": "6dd124112bfb464bf7c60fd041579143542a279fb060fec8d995d414cb986764",
+  "apkUrl": "https://github.com/estivenosorio379-eng/Lumi-Updates-/releases/download/v1.6.0-build-47768379426/Lumi-Assistant-v1.6.0.apk",
+  "sha256": "5b645ca710375f6fa4d43190930d79f09ba89e1c74fda1021b0b7381ac1ee1c8",
   "releaseNotes": "Actualización estable de Lumi 1.6.0."
 }
