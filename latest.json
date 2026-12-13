@@ -1,8 +1,8 @@
 {
-  "versionName": "1.7.0",
-  "versionCode": 1839333925,
+  "versionName": "1.9.0",
+  "versionCode": 1900017354,
   "packageName": "com.lumi.asistente.test",
-  "apkUrl": "https://github.com/estivenosorio379-eng/Lumi-Updates-/releases/download/v1.7.0-build-47839333925/Lumi-Assistant-v1.7.0.apk",
-  "sha256": "964b02cc5faddd96620d0007bb9c9cb6899488323f28f49b9d99e0221e9b8c07",
-  "releaseNotes": "Actualización estable de Lumi 1.7.0."
+  "apkUrl": "https://github.com/estivenosorio379-eng/Lumi-Updates-/releases/download/v1.9.0-build-1900017354/Lumi-Assistant-v1.9.0.apk",
+  "sha256": "5dc4c7e79bbce58480336ea45cb8a13e8394c35a3039c063adf5a14c1924adf3",
+  "releaseNotes": "Nuevo orbe Loto de luz que sigue tu dedo, avatar 3D opcional con labios que siguen la voz, Gemini incluido sin poner clave y «Oye Lumi» mejorado."
 }
